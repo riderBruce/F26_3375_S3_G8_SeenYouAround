@@ -1,4 +1,4 @@
-# Work Log – Alex Kim (Student ID: 300427965)
+**Work Log – Alex Kim (Student ID: 300427965)**
 
 | Date | Number of Hours | Description of Work Done |
 |---|---:|---|
@@ -31,15 +31,20 @@
 | November 17, 2026 | 2.00 | Created reusable components, including student cards and page headers, to improve design consistency. |
 | November 18, 2026 | 2.00 | Designed the Passing Log and Passing Log Details screens using reusable components. |
 | November 19, 2026 | 2.00 | Designed the Connection Requests and Mutual Consent screens and created sample chat screens. |
-| November 20, 2026 | 1.50 | Configured prototype flows and used AI to identify and troubleshoot navigation issues. |
+| November 20, 2026 | 4.50 | Defined the main features and designed screen layouts for Nearby, Passing Log, Connection Requests, and Chat. Configured the prototype flows and used AI to troubleshoot navigation issues. |
 | November 21, 2026 | 2.00 | Adjusted colors using predefined variables, reviewed design consistency across pages, and documented AI usage. |
-| **Total** | **52.92** | |
+| November 22, 2026 | 3.00 | Continued building the Figma prototype. Created reusable interface components and linked the screens so users could navigate and interact with the prototype. |
+| November 25, 2026 | 2.00 | Drafted the design section, documented the Figma workflow, and organized the prototype evaluation section. |
+| November 26, 2026 | 3.50 | Worked on the user survey and started collecting responses for the prototype evaluation. |
+| December 1, 2026 | 4.00 | Revised the final report and standardized its headings, tables, and spacing. Arranged and labelled the screenshots and added Appendix A for the prototype evaluation survey. |
+| **Total** | **69.92** | |
 
-## Monthly Work Hours Summary
+**Monthly Work Hours Summary**
 
 | Month | Total Hours |
 |---|---:|
 | September 2026 | 0.67 |
 | October 2026 | 21.25 |
-| November 2026 | 31.00 |
-| **Total** | **52.92** |
+| November 2026 | 44.00 |
+| December 2026 | 4.00 |
+| **Total** | **69.92** |
