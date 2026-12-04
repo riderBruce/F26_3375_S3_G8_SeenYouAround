@@ -18,3 +18,6 @@
 | November 16, 2026 | 0.83 | Broke down the Figma tasks and set a due date for each task.<br>Created the bottom navigation asset in Figma. |
 | November 21, 2026 | 0.58 | Wrote Progress Report 2. |
 | November 22, 2026 | 1.50 | Worked on the Nearby screen of the prototype.<br>Finished writing Progress Report 2. |
+| November 28, 2026 | 1.33 | Set up the final report structure (sections and headings) |
+| December 3, 2026 | 5.58 | Improved the prototype based on survey feedback.<br>Wrote the prototype improvements section of the final report.<br>Created the user journey map.<br>Completed the final report.<br>Updated README.md. |
+| **Total** | **35.48** | |
